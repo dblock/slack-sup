@@ -589,6 +589,7 @@ describe Team do
     let(:team) { Fabricate(:team) }
 
     include_context 'uses temp dir'
+
     before do
       allow(team).to receive(:sync!)
       allow(team).to receive(:inform!)
@@ -695,6 +696,7 @@ describe Team do
     let(:team) { Fabricate(:team) }
 
     include_context 'uses temp dir'
+
     before do
       allow(team).to receive(:sync!)
       allow(team).to receive(:inform!)
