@@ -39,6 +39,7 @@ describe SlackSup::App do
 
   context 'subscribed' do
     include_context 'stripe mock'
+
     let(:plan) { stripe_helper.create_plan(id: 'slack-sup-yearly', amount: 3999) }
     let(:customer) { Stripe::Customer.create(source: stripe_helper.generate_card_token, plan: plan.id, email: 'foo@bar.com', metadata: { team_id: 'T_EXTERNAL', name: 'External Team' }) }
     let!(:team) { Fabricate(:team, subscribed: true, stripe_customer_id: customer.id) }

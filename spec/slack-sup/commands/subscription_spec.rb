@@ -6,6 +6,7 @@ describe SlackSup::Commands::Subscription do
 
   shared_examples_for 'subscription' do
     include_context 'stripe mock'
+
     context 'with a plan' do
       before do
         stripe_helper.create_plan(id: 'slack-sup-yearly', amount: 3999)
@@ -100,6 +101,7 @@ describe SlackSup::Commands::Subscription do
       end
 
       it_behaves_like 'subscription'
+
       context 'with another team' do
         let!(:team2) { Fabricate(:team) }
 

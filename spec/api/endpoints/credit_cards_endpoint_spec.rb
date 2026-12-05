@@ -30,6 +30,7 @@ describe Api::Endpoints::CreditCardsEndpoint do
 
     context 'existing premium team' do
       include_context 'stripe mock'
+
       let!(:team) { Fabricate(:team) }
 
       before do
