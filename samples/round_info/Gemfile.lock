@@ -1,35 +1,34 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    actionview (8.0.5.2)
-      activesupport (= 8.0.5.2)
+    actionview (8.1.4.1)
+      activesupport (= 8.1.4.1)
       builder (~> 3.1)
       erubi (~> 1.11)
       rails-dom-testing (~> 2.2)
       rails-html-sanitizer (~> 1.6, >= 1.7.2)
-    activesupport (8.0.5.2)
+    activesupport (8.1.4.1)
       base64
-      benchmark (>= 0.3)
       bigdecimal
       concurrent-ruby (~> 1.0, >= 1.3.1)
       connection_pool (>= 2.2.5)
       drb
       i18n (>= 1.6, < 2)
+      json
       logger (>= 1.4.2)
       minitest (>= 5.1)
       securerandom (>= 0.3)
       tzinfo (~> 2.0, >= 2.0.5)
       uri (>= 0.13.1)
-    addressable (2.9.1)
+    addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     base64 (0.3.0)
-    benchmark (0.5.0)
     bigdecimal (4.1.3)
     builder (3.3.0)
     concurrent-ruby (1.3.8)
-    connection_pool (3.0.2)
-    crass (1.0.8)
-    dotenv (2.7.6)
+    connection_pool (3.0.3)
+    crass (1.0.9)
+    dotenv (2.8.1)
     drb (2.2.3)
     erubi (1.13.1)
     faraday (1.10.6)
@@ -57,7 +56,7 @@ GEM
     faraday-retry (1.0.4)
     faraday_hal_middleware (0.1.1)
       faraday_middleware (>= 0.9)
-    faraday_middleware (1.0.0)
+    faraday_middleware (1.2.1)
       faraday (~> 1.0)
     hyperclient (1.0.1)
       addressable
@@ -66,6 +65,7 @@ GEM
       faraday_middleware
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
+    json (3.2.0)
     logger (1.7.0)
     loofah (2.25.3)
       crass (~> 1.0.2)
@@ -79,7 +79,7 @@ GEM
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
     prism (2.1.0)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     racc (1.8.1)
     rails-dom-testing (2.3.0)
       activesupport (>= 5.0.0)
@@ -105,4 +105,4 @@ DEPENDENCIES
   time_ago_in_words
 
 BUNDLED WITH
-  4.0.23
+  4.1.1

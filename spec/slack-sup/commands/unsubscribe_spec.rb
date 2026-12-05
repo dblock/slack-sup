@@ -27,6 +27,7 @@ describe SlackSup::Commands::Unsubscribe do
 
     context 'with a plan' do
       include_context 'stripe mock'
+
       before do
         stripe_helper.create_plan(id: 'slack-playplay-yearly', amount: 2999, name: 'Plan')
       end
@@ -93,6 +94,7 @@ describe SlackSup::Commands::Unsubscribe do
       end
 
       it_behaves_like 'unsubscribe'
+
       context 'with another team' do
         let!(:team2) { Fabricate(:team) }
 
